@@ -1,5 +1,5 @@
 
-# TravelAppV2
+# MyTravelApp
 
 ## Overview
 
@@ -17,8 +17,8 @@ To get started with TravelAppV2, follow these steps:
 
 1. **Clone the Repository**:
    ```bash
-   git clone https://github.com/Lz027/TravelAppV2.git
-   cd TravelAppV2
+   git clone https://github.com/Khairallaa/mytravelapp-5.git
+   cd mytravelapp-5
    ```
 
 2. **Install Dependencies**:
